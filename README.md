@@ -6,7 +6,7 @@ OhMio es una app iOS que ayuda al hogar mexicano a entender, prever y reducir su
 
 Proyecto desarrollado para el **Swift Changemakers Hackathon 2026** (Human-Centered AI).
 
-**Presentación:** [Ver en Canva](#) <!-- reemplaza con tu liga -->
+**Presentación:** [Ver PDF](docs/OhMio-presentacion.pdf)
 **Demo:** [Ver video](#) <!-- opcional -->
 
 ---
